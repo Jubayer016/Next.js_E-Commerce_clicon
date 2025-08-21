@@ -1,22 +1,23 @@
-import { Public_Sans } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "./globals.css";
 
-const public_sans = Public_Sans({
-  variable: "--font-public-sans",
+const poppins = Poppins({
+  variable: "--font-poppins",
   subsets: ["latin","latin-ext"],
+  weight:["100","200","300","400","500","600","700","800","900"]
 });
 
 
 export const metadata = {
-  title: "Clicon Ecommerce",
-  description: "Clicon Ecommerce app with Next.js",
+  title: "Clicon E-commerce",
+  description: "Clicon E-commerce app with Next.js",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${public_sans.variable} antialiased font-public`}
+        className={`${poppins.variable} font-poppins`}
       >
         {children}
       </body>
